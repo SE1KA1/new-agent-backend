@@ -1,0 +1,8 @@
+flask
+flask-cors
+transformers
+peft
+safetensors
+torch
+accelerate
+tokenizers
